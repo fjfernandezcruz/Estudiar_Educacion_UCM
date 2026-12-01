@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explora los estudios y recursos académicos de la Facultad de Educación de la Universidad Complutense de Madrid.">
+    <meta name="theme-color" content="#355668">
+    <title>Estudiar | Facultad de Educación UCM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Hubot+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Facultad de Educación UCM - inicio">
+          <img class="brand-logo" src="assets/facultad-educacion-ucm-30-aniversario.png" alt="Logotipo de la Facultad de Educación de la UCM, 30 aniversario">
+          <span class="brand-copy">
+            <span class="brand-university">Universidad Complutense de Madrid</span>
+            <span class="brand-faculty">Facultad de Educación</span>
+          </span>
+        </a>
+      </div>
+    </header>
+    <nav class="nav-shell" aria-label="Navegación principal">
+      <div class="main-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#explorar">Estudios y recursos</a>
+        <a href="#orientacion">Información oficial</a>
+      </div>
+    </nav>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="page-title">
+        <div class="hero-inner">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Facultad de Educación · UCM</p>
+          <h1 id="page-title">Estudiar en Educación</h1>
+          <p class="hero-lede">Encuentra tu camino en la Facultad: estudios, formación y recursos para acompañarte durante tu etapa universitaria.</p>
+          <div class="hero-note">
+            <span class="hero-note-icon" aria-hidden="true">i</span>
+            <p>Explora las opciones por tema y consulta siempre los requisitos y plazos en las páginas oficiales de la UCM.</p>
+          </div>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="decoration-ring ring-one"></span>
+          <span class="decoration-ring ring-two"></span>
+          <span class="decoration-dot"></span>
+        </div>
+      </section>
+
+      <section class="quick-section" aria-label="Accesos rápidos">
+        <a class="quick-card" href="https://educacion.ucm.es/grado">
+          <span class="quick-icon quick-icon-chart" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Zm4 2.5v5c3 2 7 2 10 0v-5M21 9v6"/></svg>
+          </span>
+          <span class="quick-copy"><strong>Quiero estudiar un grado</strong><span>Consulta la oferta de grado</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="quick-card" href="https://educacion.ucm.es/master">
+          <span class="quick-icon quick-icon-doc" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 3.75h7l4 4v12.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Zm7 0v4h4M8.5 12h7m-7 3.5h7"/></svg>
+          </span>
+          <span class="quick-copy"><strong>Busco un máster</strong><span>Explora los estudios de posgrado</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="quick-card" href="https://educacion.ucm.es/practicum">
+          <span class="quick-icon quick-icon-message" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM8 7V5h8v2M4 12h16M10 12v2h4v-2"/></svg>
+          </span>
+          <span class="quick-copy"><strong>Ya soy estudiante</strong><span>Información sobre el prácticum</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="directory-section" id="explorar" aria-labelledby="directory-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="directory-title">Estudios y recursos</h2>
+            <p class="section-intro">Explora por tema o busca lo que necesitas para comenzar o continuar tus estudios.</p>
+          </div>
+          <p class="resource-count" id="results-count" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <div class="search-panel">
+          <label class="search-box" for="resource-search">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="visually-hidden">Buscar en estudios y recursos</span>
+            <input id="resource-search" type="search" placeholder="Ej.: grado, prácticas, TFG…" autocomplete="off">
+          </label>
+          <div class="filter-row" role="group" aria-label="Filtrar por tema">
+            <button class="filter-chip is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filter-chip" type="button" data-filter="grado" aria-pressed="false">Grado</button>
+            <button class="filter-chip" type="button" data-filter="posgrado" aria-pressed="false">Posgrado</button>
+            <button class="filter-chip" type="button" data-filter="formacion" aria-pressed="false">Otras enseñanzas</button>
+            <button class="filter-chip" type="button" data-filter="recursos" aria-pressed="false">Durante tus estudios</button>
+          </div>
+        </div>
+
+        <div class="resource-grid" id="resource-grid">
+          <article class="resource-card" data-category="grado">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">01</span><span class="category-label">Grado</span></div>
+            <h3>Estudios de grado</h3>
+            <p>Descubre los grados y dobles grados de la Facultad, su acceso y matrícula.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/grado">Oferta de grado y acceso <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="posgrado">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">02</span><span class="category-label">Posgrado</span></div>
+            <h3>Másteres universitarios</h3>
+            <p>Amplía tu formación y consulta los másteres ofertados, el acceso y la matrícula.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/master">Oferta de máster y acceso <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="posgrado">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">03</span><span class="category-label">Posgrado</span></div>
+            <h3>Doctorado</h3>
+            <p>Conoce los programas de doctorado, el acceso y la matrícula.</p>
+            <ul class="resource-links">
+              <li><a href="https://www.ucm.es/doctorado-en-educacion">Programa de Doctorado en Educación <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://educacion.ucm.es/estudiar">Consultar doctorado en la página oficial Estudiar <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="formacion">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">04</span><span class="category-label">Otras enseñanzas</span></div>
+            <h3>Títulos propios y formación continua</h3>
+            <p>Consulta la información sobre títulos de Magíster, Especialista y Experto y formación continua.</p>
+            <ul class="resource-links">
+              <li><a href="https://www.ucm.es/cfp/matr%C3%ADcula-titulos-propios">Matrícula de títulos propios · UCM <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://educacion.ucm.es/estudiar">Consultar otras enseñanzas en la página oficial Estudiar <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="formacion">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">05</span><span class="category-label">Otras enseñanzas</span></div>
+            <h3>Licenciaturas e ingenierías</h3>
+            <p>Accede a la información sobre estas enseñanzas y sus instrucciones académicas.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/estudiar">Consultar en la página oficial Estudiar <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="recursos">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">06</span><span class="category-label">Durante tus estudios</span></div>
+            <h3>Prácticum</h3>
+            <p>Encuentra información sobre las prácticas de la Facultad y su organización.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/practicum">Prácticum de la Facultad <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="recursos">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">07</span><span class="category-label">Durante tus estudios</span></div>
+            <h3>Trabajos Fin de Grado</h3>
+            <p>Consulta las guías, la información y los recursos para tu TFG.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/tfg">Información sobre el TFG <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="formacion">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">08</span><span class="category-label">Otras enseñanzas</span></div>
+            <h3>Declaración Eclesiástica de Competencia Académica</h3>
+            <p>Consulta los requisitos y las asignaturas de la formación DECA.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/deca">Información sobre la DECA <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No encontramos resultados con esa búsqueda. Prueba con otra palabra o categoría.</p>
+      </section>
+
+      <section class="closing-banner" id="orientacion" aria-labelledby="closing-title">
+        <div>
+          <p class="eyebrow">Da el siguiente paso</p>
+          <h2 id="closing-title">Consulta la información oficial</h2>
+          <p>Comprueba la oferta, los requisitos y los plazos actualizados en la web de la Facultad.</p>
+        </div>
+        <a class="button button-light" href="https://educacion.ucm.es/estudiar">Ir a Estudiar en la UCM <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="https://educacion.ucm.es/">Facultad de Educación <span>Universidad Complutense de Madrid</span></a>
+        <p>Estudiar · Prototipo de acceso a recursos institucionales</p>
+      </div>
+    </footer>
+  </body>
+</html>
