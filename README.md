@@ -15,3 +15,5 @@ Visita `http://localhost:8000`. El sitio utiliza HTML, CSS y JavaScript nativos,
 ## Contenido y mantenimiento
 
 El prototipo se ha elaborado a partir de la estructura indexada de la página [Estudiar](https://educacion.ucm.es/estudiar). Como no fue posible acceder a esa página durante su creación, es necesario cotejar su contenido y sus destinos antes de considerarlo completo. Los apartados cuyos enlaces específicos no se pudieron confirmar dirigen explícitamente a la página oficial Estudiar. La oferta, los requisitos y los plazos deben consultarse en la UCM.
+
+Los recursos de doctorado se han recopilado a partir del índice público de la UCM, sin acceso directo a la página de Doctorado. Algunos son enlaces relacionados de la Escuela de Doctorado; hay que cotejar la página original para comprobar sus destinos y completar el calendario y el protocolo de la Facultad.
