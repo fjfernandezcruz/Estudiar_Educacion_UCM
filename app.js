@@ -42,6 +42,13 @@ for (const button of filterButtons) {
       filterButton.setAttribute("aria-pressed", String(isActive));
     }
 
+    document.querySelector('a[href="#doctorado"]').addEventListener("click", () => {
+      if (document.querySelector("#doctorado").hidden) {
+        searchInput.value = "";
+        document.querySelector('[data-filter="todos"]').click();
+      }
+    });
+
     updateResources();
   });
 }
